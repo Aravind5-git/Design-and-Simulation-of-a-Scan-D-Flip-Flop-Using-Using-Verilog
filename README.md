@@ -14,6 +14,7 @@ The aim is to design and simulate a **Scan D Flip-Flop** using **Verilog HDL** a
 ---
 ## Circuit Diagram of MUX-based Scan DFF
 
+<img width="565" height="228" alt="image" src="https://github.com/user-attachments/assets/39eeb711-569a-433a-8eb7-1c726660de3e" />
 
 
 
@@ -133,16 +134,17 @@ endmodule
 
 ```
 
-## Truth Table for 3-Bit LFSR
+## Truth Table for MUX-based Scan DFF
 
-![image](https://github.com/user-attachments/assets/567af4cf-875d-448b-b616-40e450d5bbde)
+<img width="497" height="178" alt="image" src="https://github.com/user-attachments/assets/17249ec2-ec6b-46f5-8c66-c79f58327f4e" />
+
 
 
 ## Simulation Results
 
 ### Simulation Waveforms
 
-
+//Attach the simulatation waveform here
 
 
 ## Results
